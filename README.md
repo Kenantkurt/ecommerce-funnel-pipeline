@@ -6,6 +6,8 @@ An end-to-end analysis of **233 million real e-commerce events** from **10 milli
 
 **[Live dashboard on Tableau Public](https://public.tableau.com/app/profile/kenan.kurt/viz/ecommerce_dashboard_17959011017170/Dashboard1)**
 
+[![Dashboard preview](images/dashboard_preview.png)](https://public.tableau.com/app/profile/kenan.kurt/viz/ecommerce_dashboard_17959011017170/Dashboard1)
+
 ---
 
 ## The answer in 30 seconds
