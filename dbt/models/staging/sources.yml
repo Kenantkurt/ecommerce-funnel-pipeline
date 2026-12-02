@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: ecommerce
+    database: dev
+    schema: ecommerce
+    description: "Tables built by the v1 Databricks notebooks."
+    tables:
+      - name: events_silver
+        description: "One row per user event (view, cart, purchase), cleaned in v1."
