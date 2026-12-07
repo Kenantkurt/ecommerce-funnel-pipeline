@@ -31,4 +31,7 @@ clean-targets:         # directories to be removed by `dbt clean`
 # files using the `{{ config(...) }}` macro.
 models:
   ecommerce_funnel:
-      +materialized: view
+    +materialized: view
+    marts:
+      +materialized: table
+
